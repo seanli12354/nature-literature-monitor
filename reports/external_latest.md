@@ -1,49 +1,67 @@
 # Weekly external information monitor
 
-Run date: 2026-11-16
-New records: 5
+Run date: 2026-11-23
+New records: 7
 
-## Solutions for building a new power system: The role of grids, storage and hydropower - IRENA – International Renewable Energy Agency
+## Hydrological Sciences | GMID: a new high-resolution dataset for drought assessment at global scale. - EGU Blogs
 
-- Date: 2026-11-14
-- Source: IRENA
-- Topics: Hydropower; Energy systems
-- Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxNcVlTMW9Qc3Fjdkpab0MwRHFaTEc2eEU5QkJuNGZqTng1UXd1cUdmZE05QlhPbm80bWlIYXVBaDdUX0kyMlJtam9Nd0VIS0xydzRIV3ktTFNoY0Y2X0I0YTNVOVdLQ3FLWjExaExSc2ttN2xsZG1EM0RxSEtvZGpWczZFWDBYd3c1ejFFbXE1RHVGUUJkTnNMbDFDMmNDLU5QNWNBdG5QQS1kSDI5aFZZdnFiRkE4ZUJzY0lXeVVzak96S1hO?oc=5
+- Date: 2026-11-19
+- Source: EGU
+- Topics: Climate and drought
+- Link: https://news.google.com/rss/articles/CBMidEFVX3lxTE1VNE5vYzdxSkxFNUwxMGhoV25XRGRfRVFTSnRyTDN4M0dxNnNFbXBkRGxKck5MeUMySlliMlRITm8zMzZlUkZILU5vMXR6QXdtb0gxN1dxb3dVeXZtbjQxZ1RUeG1acThnbDctYXRaTjAzZ3B1?oc=5
 
-Solutions for building a new power system: The role of grids, storage and hydropower &nbsp;&nbsp; IRENA – International Renewable Energy Agency
+Hydrological Sciences | GMID: a new high-resolution dataset for drought assessment at global scale. &nbsp;&nbsp; EGU Blogs
 
-## Hydropower generation in the Southwest fell to record lows this summer - U.S. Energy Information Administration (EIA) (.gov)
+## Extreme weather poses growing risks to global oil and natural gas shipping, new IEA report finds - IEA - International Energy Agency
+
+- Date: 2026-11-18
+- Source: IEA
+- Topics: Climate and drought
+- Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxPVzEyaDRXMTFMbnlVbjRuODlwSndsb01TWWRZV2F3b0ZzeWZrejlqYThKZjdBNUVNcURXdk1RV0xiNlRMbUxVbHhsN2RicmhEYzFnTWFkS3NyalY4UTlUU1QyS1k1OUNXNmlTX1FOdEFvX191X0pQOUxQVGlJclFmM295VVAwWWNGZG9sbWNIbnFWYjdTMFF6VFJncWJwWFh6MktUZW16X0ZMaU9hOEs1Ymp3S3Y1TXlIS2E2cA?oc=5
+
+Extreme weather poses growing risks to global oil and natural gas shipping, new IEA report finds &nbsp;&nbsp; IEA - International Energy Agency
+
+## Extreme Weather Risks to International Oil and Natural Gas Shipping - IEA - International Energy Agency
+
+- Date: 2026-11-18
+- Source: IEA
+- Topics: Climate and drought
+- Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ1FrdS1MUjN5cWdWbEl4aXQydmFBMnVPbGRLSXNhZkl3cVZ4TWZDaEtqdHAxLXNqaTJyb0JvbGVweEJZcFU5Wi1tQ1FFNVR3OGJpWnNDUW04c0s4TnpKeHJ5M2VHQk1Bc05PQzU1MjBQTGhLcHA4cUNNR1ZGVl8xdHUzd0F6am53M1hfazlrZmU0eEtzLWwwNjZ3NA?oc=5
+
+Extreme Weather Risks to International Oil and Natural Gas Shipping &nbsp;&nbsp; IEA - International Energy Agency
+
+## Top 10 Things You Didn't Know about Hydropower - Department of Energy (.gov)
+
+- Date: 2026-11-18
+- Source: DOE
+- Topics: Hydropower
+- Link: https://news.google.com/rss/articles/CBMigwFBVV95cUxQZXpDYWFBbWh4c1JVUlBjcC1FSG1kX29tWU5YdHZUMlJOUXdpdnloaDZfTnZoOUtNVngyTkU4TVdnY2lKcWZVaF9mckd0bXMybnVnWmdxbWFuSW5EdFVneERuNXB1aHlfQ0loQm1zRURyN0ZaNjF5UGJ5SWp5MkoxVEdiTQ?oc=5
+
+Top 10 Things You Didn't Know about Hydropower &nbsp;&nbsp; Department of Energy (.gov)
+
+## Monthly Electricity Statistics - IEA - International Energy Agency
+
+- Date: 2026-11-17
+- Source: IEA
+- Topics: Energy systems
+- Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZFQ1aXNLNHpjelhUeVZMSFNoMkc2UzNYTThaN0huYmdjVE5uX0dLNFRCTUV2QVNBMkVVcTl1aXFtWl9OTW1CTnlGZVFENEtiSXc0V0JudlpDbVRGQUlMcHZSS1EwRzdOT1ZQcGJVbzRmV1MwaTcwUG0wc0h3a0dUOFZWeTAzRXZu?oc=5
+
+Monthly Electricity Statistics &nbsp;&nbsp; IEA - International Energy Agency
+
+## Hydropower Market Reports - Department of Energy (.gov)
 
 - Date: 2026-11-13
-- Source: EIA
+- Source: DOE
 - Topics: Hydropower
-- Link: https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2T1FtbkEydzM0ZWR3bDNlZkFJTFFKXzVobFpJMnBTVEQwZmhHVjczOVVFaXhNOVZYWmNuVXh5Z1NPcFdQelFubXdfcjFBOC1GYUJseWxZNUJUakZBQ2dYREJZUQ?oc=5
+- Link: https://news.google.com/rss/articles/CBMia0FVX3lxTFBDaFBBaDM5R0pCWHhzdHc4VENVbXNPMXBtVlZIT2FGcXlaZU5DMmFDUDFBQjhVSmZYVUpHYS1wWWkxYko5WlRza19WSy1FYzN4TjhSdWhzckxrcFd4WkxDWFJJNTFJS1JhcWxv?oc=5
 
-Hydropower generation in the Southwest fell to record lows this summer &nbsp;&nbsp; U.S. Energy Information Administration (EIA) (.gov)
+Hydropower Market Reports &nbsp;&nbsp; Department of Energy (.gov)
 
-## Hydropower Special Market Report - IEA - International Energy Agency
+## Study Outlines Path for Small Hydropower Facilities to Connect to the Electric Grid - Department of Energy (.gov)
 
-- Date: 2026-11-12
-- Source: IEA
+- Date: 2026-11-07
+- Source: DOE
 - Topics: Hydropower
-- Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxQSGctZHRPc3RkWTMyczVUbWhlWlBPUHJXTElFemYydjVtaVB4V1FSaHg2MVkxcVlYNlM2ZlVvWlVwM2NEMy1SWWR1QlFQcEpDb09yX1ZtbjVaNjlEOWJvZzJNOUY0dHB0Q0NCalhEa3lCMVlfRzc3RDVWNkdCcHcwMkt5VWxjWXdGUDVQQjFEXzl4aWNYeTljbi1RWkxMaW9kZ3pVWA?oc=5
+- Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxNd243amI1b2RoYWYxRHh6SVJ4NUppa003b3U3d3RPblc4eS1ya1VjWHZvbEtiTEs2MWlwMlA0aUZaRmF4U3BacTduTmloT0RiMGNZaUxHUUNKVGp3blNmMGliRWdTMjA4YUVFbmVNd1NpTzRQQTgxUnVRa0hrakJFOVp6eFZhZDBRa0FCb1diTWdlbU5TT080clMtbjlhdzF3QVlwOHhKZFZpX1pac3RaYlFR?oc=5
 
-Hydropower Special Market Report &nbsp;&nbsp; IEA - International Energy Agency
-
-## Utilities deliver record 21,000 kms of new grid as transition investment rises to more than $156 billion per year - IRENA – International Renewable Energy Agency
-
-- Date: 2026-11-10
-- Source: IRENA
-- Topics: Energy systems
-- Link: https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNGdJQlE4aGgyQ2o2LTMzNnBaMG5HNFdfM3dJRGdiUTRMZFVTOGYwLU9DVk43aW9UZDh5SWc2TWgxelJvOWFnNkd3ckxQWkpjbDk3b1NKbnU2Sk4xWnJnY3ZSa1ZEM21iWFExaFJDbjdyZ3U3RkFJeEVUQkNqdHAxbkMzLVdxODdOLUt3eUQxWEFia2NQeTRJX2N4akhyZ0lsMmN6ZWVQYjUtbXAtbTFkY1JXM0VWV1I0TzR5ZzliajRhejcxWWZlZ1RrLXIzSE5idS1vd21CVDJHV0VhaWYwXzN3RQ?oc=5
-
-Utilities deliver record 21,000 kms of new grid as transition investment rises to more than $156 billion per year &nbsp;&nbsp; IRENA – International Renewable Energy Agency
-
-## Renewable Electricity Progress Tracker - IEA - International Energy Agency
-
-- Date: 2026-11-06
-- Source: IEA
-- Topics: Energy systems
-- Link: https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmxHUVBBdE5HY1ZOX25HWFQzcTh2U3RRM0ZvMkhrSkJZSmJwZGhLaVBDa1J1X1dRNlQta0lsWExIZEZBRE45QUViczY1MVZYckxucXlEaGtsOC1RNFhRWFVvWkxhUmFSaG8tU0QzUVFZUXI5QmxtU2JTUW9kMTdfOWxlcGY4S0lNNnZjWg?oc=5
-
-Renewable Electricity Progress Tracker &nbsp;&nbsp; IEA - International Energy Agency
+Study Outlines Path for Small Hydropower Facilities to Connect to the Electric Grid &nbsp;&nbsp; Department of Energy (.gov)
