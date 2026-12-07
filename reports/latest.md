@@ -1,6 +1,6 @@
-# Literature monitor — 2026-11-30
+# Literature monitor — 2026-12-07
 
-**Window:** 2026-06-03 to 2026-11-30  |  **New this run:** 6  |  **High/Medium relevance in database:** 286
+**Window:** 2026-06-10 to 2026-12-07  |  **New this run:** 7  |  **High/Medium relevance in database:** 293
 
 Based on OpenAlex metadata and abstracts only, not full-text review.
 
@@ -319,6 +319,15 @@ Based on OpenAlex metadata and abstracts only, not full-text review.
 - **Real-world hook:** Application to hydropower operations and floating photovoltaic expansion in the Zambezi Watercourse, a transboundary water system.
 - **Direction hint:** Investigate how equity-focused optimization frameworks can be integrated into reservoir operation planning under climate uncertainty to improve drought resilience without significant efficiency trade-offs.
 
+## From linear to nonlinear: Deriving long-term operating rules for hydro-wind-photovoltaic complementary systems with deep reinforcement learning
+- **Journal/date/type:** Energy / 2026-06-14 / article
+- **DOI:** https://doi.org/10.1016/j.energy.2026.141672  |  **Citations/yr:** 4.0
+- **Found via:**  | cites Quantifying the impact of extreme weather on China’s hydropower–wind–solar renew
+- **Relevance:** High  |  **Scope:** Not established from title
+- **Stated gap / future work:** Not established from title
+- **Real-world hook:** Not established from title
+- **Direction hint:** Investigate how deep reinforcement learning can optimize reservoir operating rules to manage turbine releases and spill under variable solar and wind generation.
+
 ## Unfolding the relationship between seasonal forecast skill and value in hydropower production: a global analysis
 - **Journal/date/type:** Hydrology and earth system sciences / 2022-05-09 / article
 - **DOI:** https://doi.org/10.5194/hess-26-2431-2022  |  **Citations/yr:** 4.0
@@ -454,14 +463,14 @@ Based on OpenAlex metadata and abstracts only, not full-text review.
 - **Real-world hook:** Not established from title
 - **Direction hint:** How can contract energy decision-making frameworks incorporate the timing and uncertainty of hydro-solar complementary operations to optimize reservoir storage and turbine releases?
 
-## From linear to nonlinear: Deriving long-term operating rules for hydro-wind-photovoltaic complementary systems with deep reinforcement learning
-- **Journal/date/type:** Energy / 2026-06-14 / article
-- **DOI:** https://doi.org/10.1016/j.energy.2026.141672  |  **Citations/yr:** 2.0
-- **Found via:**  | cites Quantifying the impact of extreme weather on China’s hydropower–wind–solar renew
-- **Relevance:** High  |  **Scope:** Not established from title
-- **Stated gap / future work:** Not established from title
-- **Real-world hook:** Not established from title
-- **Direction hint:** Investigate how deep reinforcement learning can optimize reservoir operating rules to manage turbine releases and spill under variable solar and wind generation.
+## Stress Testing Hydropower Operation Under Variable Renewable Energy Integration: Potential Impacts and Dynamically Adaptive Strategies
+- **Journal/date/type:** Water Resources Research / 2026-07-01 / article
+- **DOI:** https://doi.org/10.1029/2025wr042832  |  **Citations/yr:** 2.0
+- **Found via:** (hydropower OR hydroelectric OR reservoir) AND (flexibility OR "grid services" OR balancing); (hydropower OR hydroelectric OR reservoir) AND (photovoltaic OR solar OR wind) AND ("water saving" OR "water conservation" OR "stored water" OR "water balance" OR "water level" OR "carryover storage"); (hydropower OR hydroelectric) AND (flexibility OR "grid services" OR balancing OR "capacity credit"); (hydropower OR hydroelectric) AND (solar OR wind OR photovoltaic OR "variable renewable"); (reservoir OR dam) AND (operation OR reoperation) AND (electricity OR power OR energy) | cites Balancing-oriented hydropower operation makes the clean energy transition more a; Quantifying the impact of extreme weather on China’s hydropower–wind–solar renew
+- **Relevance:** High  |  **Scope:** Regional with transferable mechanism (the ST-SDDP framework can be adapted to other systems).
+- **Stated gap / future work:** None stated explicitly, but the abstract implies further exploration of adaptive operational paradigms under evolving external environments and multisectoral water management demands.
+- **Real-world hook:** Implementation on a hydro-wind-solar clean energy base in Southwest China, reflecting real regional energy system challenges.
+- **Direction hint:** Investigate how the ST-SDDP framework can be generalized or adapted to other hydropower-dependent regions facing high VRE integration and explore its application under different climate and water availability scenarios.
 
 ## A Nonlinear Model for Evaluating Dynamic Resilience of Water Supply Hydropower Generation‐Environment Conservation Nexus System
 - **Journal/date/type:** Water Resources Research / 2023-11-01 / article
@@ -498,6 +507,15 @@ Based on OpenAlex metadata and abstracts only, not full-text review.
 - **Stated gap / future work:** The model serves as a bottom-up step to generate candidate projects for further evaluation in integrated resource planning models; integration with top-down planning remains to be done.
 - **Real-world hook:** Application of the model to select multiple pumped-hydro storage projects near the Sobradinho hydropower plant reservoir in Brazil.
 - **Direction hint:** How can this integer programming approach be integrated with power system operation models to evaluate the flexibility benefits of PHS for wind and solar integration under climate and hydrological uncertainties?
+
+## Unlocking long-term flexibility of cascade hydropower for wind and solar integration through bundled flood-control storage allocation
+- **Journal/date/type:** Applied Energy / 2026-12-04 / article
+- **DOI:** https://doi.org/10.1016/j.apenergy.2026.129434  |  **Citations/yr:** 0.0
+- **Found via:** (hydropower OR hydroelectric OR reservoir) AND (photovoltaic OR solar) AND (spill OR spillage OR "spilled water" OR "water spillage" OR curtailment); (hydropower OR hydroelectric) AND (solar OR wind OR photovoltaic OR "variable renewable"); (hydropower OR hydroelectric) AND (flexibility OR "grid services" OR balancing OR "capacity credit") | cites Balancing-oriented hydropower operation makes the clean energy transition more a; Variable renewables fortify Ecuador’s power system against recurrences of drough; Quantifying the impact of extreme weather on China’s hydropower–wind–solar renew; Stress Testing Hydropower Operation Under Variable Renewable Energy Integration:; Evaluation of the risk and benefit of the complementary operation of the large w
+- **Relevance:** High  |  **Scope:** Not established from title
+- **Stated gap / future work:** Not established from title
+- **Real-world hook:** Not established from title
+- **Direction hint:** Investigate how flood-control storage allocation strategies in cascade hydropower systems can enhance flexibility for integrating variable renewable energy sources like wind and solar.
 
 ## Dynamic modelling of water–energy interactions in hybrid floating photovoltaic–hydropower systems
 - **Journal/date/type:** Renewable Energy / 2026-11-12 / article
@@ -597,15 +615,6 @@ Based on OpenAlex metadata and abstracts only, not full-text review.
 - **Stated gap / future work:** None stated explicitly in the abstract.
 - **Real-world hook:** The need to honor short-block dispatch commitments in grid-connected VS-PSH operation while limiting component degradation.
 - **Direction hint:** How can reinforcement learning-based control architectures be further developed and generalized to optimize hydropower flexibility and degradation trade-offs under varying grid dispatch scenarios?
-
-## Stress Testing Hydropower Operation Under Variable Renewable Energy Integration: Potential Impacts and Dynamically Adaptive Strategies
-- **Journal/date/type:** Water Resources Research / 2026-07-01 / article
-- **DOI:** https://doi.org/10.1029/2025wr042832  |  **Citations/yr:** 0.0
-- **Found via:** (hydropower OR hydroelectric OR reservoir) AND (flexibility OR "grid services" OR balancing); (hydropower OR hydroelectric OR reservoir) AND (photovoltaic OR solar OR wind) AND ("water saving" OR "water conservation" OR "stored water" OR "water balance" OR "water level" OR "carryover storage"); (hydropower OR hydroelectric) AND (flexibility OR "grid services" OR balancing OR "capacity credit"); (hydropower OR hydroelectric) AND (solar OR wind OR photovoltaic OR "variable renewable"); (reservoir OR dam) AND (operation OR reoperation) AND (electricity OR power OR energy) | cites Balancing-oriented hydropower operation makes the clean energy transition more a; Quantifying the impact of extreme weather on China’s hydropower–wind–solar renew
-- **Relevance:** High  |  **Scope:** Regional with transferable mechanism (the ST-SDDP framework can be adapted to other systems).
-- **Stated gap / future work:** None stated explicitly, but the abstract implies further exploration of adaptive operational paradigms under evolving external environments and multisectoral water management demands.
-- **Real-world hook:** Implementation on a hydro-wind-solar clean energy base in Southwest China, reflecting real regional energy system challenges.
-- **Direction hint:** Investigate how the ST-SDDP framework can be generalized or adapted to other hydropower-dependent regions facing high VRE integration and explore its application under different climate and water availability scenarios.
 
 ## Grasping Hydrological Droughts in Highly Hydropower Regulated Alpine Watersheds
 - **Journal/date/type:** Water Resources Research / 2026-07-01 / article
@@ -1129,6 +1138,15 @@ Based on OpenAlex metadata and abstracts only, not full-text review.
 - **Real-world hook:** Focus on climate risk mitigation and resilience building in Africa
 - **Direction hint:** How can hydropower operations in Africa be optimized to enhance climate resilience and mitigate climate risks under uncertainty?
 
+## A smart energy systems planning framework for high-renewable transitions in emerging energy systems: Application to Ghana
+- **Journal/date/type:** Renewable Energy / 2026-08-02 / article
+- **DOI:** https://doi.org/10.1016/j.renene.2026.126215  |  **Citations/yr:** 8.0
+- **Found via:** (hydropower OR hydroelectric) AND (flexibility OR "grid services" OR balancing OR "capacity credit"); (hydropower OR hydroelectric) AND (solar OR wind OR photovoltaic OR "variable renewable")
+- **Relevance:** Medium  |  **Scope:** Regional
+- **Stated gap / future work:** None stated explicitly in the abstract.
+- **Real-world hook:** Application to Ghana's national energy system as a representative Sub-Saharan African case study for high-renewable transitions.
+- **Direction hint:** Investigate how integrating large-scale solar PV with hydropower reservoirs and storage affects reservoir operations, turbine releases, and spill under realistic operating constraints in emerging energy systems similar to Ghana.
+
 ## Hydrogen storage with gravel and pipes in lakes and reservoirs
 - **Journal/date/type:** Nature Communications / 2024-09-04 / article
 - **DOI:** https://doi.org/10.1038/s41467-024-52237-1  |  **Citations/yr:** 7.9
@@ -1191,15 +1209,6 @@ Based on OpenAlex metadata and abstracts only, not full-text review.
 - **Stated gap / future work:** Further quantification of altitudinal heterogeneity in runoff drivers in other regions at high spatio-temporal resolution; understanding future impacts of snow thinning on runoff seasonality trends influenced by reservoirs and precipitation seasonality.
 - **Real-world hook:** Hydropower reservoir construction impacts on runoff seasonality and variability in the Yalong River basin, a tributary of the Yangtze River, with implications for water resource allocation under climate change.
 - **Direction hint:** Investigate how reservoir operation strategies can be optimized to manage runoff variability and seasonality under changing snow cover and precipitation patterns in hydropower-dependent basins.
-
-## A smart energy systems planning framework for high-renewable transitions in emerging energy systems: Application to Ghana
-- **Journal/date/type:** Renewable Energy / 2026-08-02 / article
-- **DOI:** https://doi.org/10.1016/j.renene.2026.126215  |  **Citations/yr:** 6.0
-- **Found via:** (hydropower OR hydroelectric) AND (flexibility OR "grid services" OR balancing OR "capacity credit"); (hydropower OR hydroelectric) AND (solar OR wind OR photovoltaic OR "variable renewable")
-- **Relevance:** Medium  |  **Scope:** Regional
-- **Stated gap / future work:** None stated explicitly in the abstract.
-- **Real-world hook:** Application to Ghana's national energy system as a representative Sub-Saharan African case study for high-renewable transitions.
-- **Direction hint:** Investigate how integrating large-scale solar PV with hydropower reservoirs and storage affects reservoir operations, turbine releases, and spill under realistic operating constraints in emerging energy systems similar to Ghana.
 
 ## Multi-objective optimization of water–sediment-ecology coordinated operation for cascade reservoirs in the Yellow River Basin
 - **Journal/date/type:** Journal of Hydrology / 2026-07-22 / article
@@ -1327,6 +1336,24 @@ Based on OpenAlex metadata and abstracts only, not full-text review.
 - **Real-world hook:** Planned future hydropower dams concentrated in Global South countries and their potential to elevate extinction risk.
 - **Direction hint:** Investigate operational strategies or planning frameworks for hydropower that minimize biodiversity impacts while supporting renewable energy goals, especially in regions with high conservation value.
 
+## Multi-timescale coordination of hydro–wind–PV systems with pumped storage for enhanced operational flexibility
+- **Journal/date/type:** Energy Conversion and Management / 2026-08-15 / article
+- **DOI:** https://doi.org/10.1016/j.enconman.2026.122051  |  **Citations/yr:** 4.0
+- **Found via:**  | cites Complementary scheduling of hydro-wind-PV-storage systems: Addressing flexibilit; Economic operation of a wind-solar-hydro complementary system considering risks 
+- **Relevance:** Medium  |  **Scope:** Not established from title
+- **Stated gap / future work:** Not established from title
+- **Real-world hook:** Not established from title
+- **Direction hint:** Not established from title
+
+## Artificial intelligence-based response surface stochastic dynamic programming for long-term operation rule derivation of cascade hydropower reservoirs
+- **Journal/date/type:** Journal of Hydrology / 2026-08-10 / article
+- **DOI:** https://doi.org/10.1016/j.jhydrol.2026.136216  |  **Citations/yr:** 4.0
+- **Found via:** (reservoir OR dam) AND (operation OR reoperation) AND (electricity OR power OR energy) | cites Hydropower curtailment in Yunnan Province, southwestern China: Constraint analys
+- **Relevance:** Medium  |  **Scope:** Regional
+- **Stated gap / future work:** Not established from title
+- **Real-world hook:** Not established from title
+- **Direction hint:** Explore how AI-enhanced stochastic dynamic programming can improve flexible operation of cascade hydropower systems under uncertainty.
+
 ## Machine Learning-Based Sedigraph Reconstruction for Enhanced Sediment Yield Estimation in the Upper Blue Nile Basin
 - **Journal/date/type:** EarthArXiv / 2026-07-30 / preprint
 - **DOI:** https://doi.org/10.31223/x5bv38  |  **Citations/yr:** 4.0
@@ -1335,6 +1362,15 @@ Based on OpenAlex metadata and abstracts only, not full-text review.
 - **Stated gap / future work:** Challenges remain due to incomplete datasets from instrument malfunctions and logistical constraints during extreme events; further work could enhance data collection and model robustness.
 - **Real-world hook:** The study is tied to sedimentation threats to Lake Tana's ecology and the operational efficiency of the Grand Ethiopian Renaissance Dam (GERD), a critical hydropower infrastructure in Ethiopia.
 - **Direction hint:** How can machine learning-based sediment yield estimation methods be integrated with reservoir operation models to optimize hydropower generation and sediment management under climate variability and data scarcity?
+
+## Operational and market impacts of residential solar photovoltaics using a system operator-derived dispatch framework
+- **Journal/date/type:** Energy / 2026-07-10 / article
+- **DOI:** https://doi.org/10.1016/j.energy.2026.141862  |  **Citations/yr:** 4.0
+- **Found via:** (hydropower OR hydroelectric) AND (solar OR wind OR photovoltaic OR "variable renewable")
+- **Relevance:** Medium  |  **Scope:** Regional
+- **Stated gap / future work:** None stated
+- **Real-world hook:** Analysis based on New Zealand's electricity market and system operator's market clearing engine
+- **Direction hint:** How do the timing and magnitude of solar PV-induced reductions in hydro turbine dispatch affect reservoir storage dynamics, spill, and operating rule constraints in hydro-solar complementary systems?
 
 ## Intelligent mining of generation operation rules for cascade hydropower reservoirs driven by large language models and knowledge graphs
 - **Journal/date/type:** Journal of Hydrology / 2026-06-17 / article
@@ -1588,6 +1624,24 @@ Based on OpenAlex metadata and abstracts only, not full-text review.
 - **Real-world hook:** The study provides a continental-scale ranking to guide national feasibility studies for distributed small-reservoir PSH development in Europe.
 - **Direction hint:** How can detailed national-level constraints and operating rules be integrated with this GIS screening to assess the feasibility and operational impacts of small-reservoir PSH on hydropower flexibility and reservoir management under renewable integration?
 
+## Global warming intensifies compound renewable energy droughts
+- **Journal/date/type:** Communications Earth & Environment / 2026-10-29 / article
+- **DOI:** https://doi.org/10.1038/s43247-026-04183-7  |  **Citations/yr:** 2.0
+- **Found via:**  | cites Quantifying the impact of extreme weather on China’s hydropower–wind–solar renew
+- **Relevance:** Medium  |  **Scope:** Global or transferable mechanism
+- **Stated gap / future work:** The study highlights the need to integrate compound risk assessments into renewable energy planning to ensure system reliability under warming scenarios, implying further work on planning and adaptation strategies.
+- **Real-world hook:** The transition to renewable energy systems to mitigate climate change and achieve climate neutrality, and the challenges posed by increasing renewable energy droughts under global warming scenarios (1.5°C, 2°C, and 3°C).
+- **Direction hint:** How can reservoir operating rules and hydro-solar complementary operations be adapted to mitigate the increased risk of renewable energy droughts driven by solar radiation variability under climate warming?
+
+## Effects of Reduced Precipitation and Water Level Variability on Phytoplankton Dynamics and Thermal Structure in a Large Tropical Reservoir
+- **Journal/date/type:** Water Resources Research / 2026-09-29 / article
+- **DOI:** https://doi.org/10.1029/2026wr043749  |  **Citations/yr:** 2.0
+- **Found via:** (hydropower OR hydroelectric OR reservoir) AND (flexibility OR "grid services" OR balancing); (hydropower OR hydroelectric) AND (drought OR "power shortage" OR outage OR blackout); (hydropower OR hydroelectric) AND (flexibility OR "grid services" OR balancing OR "capacity credit")
+- **Relevance:** Medium  |  **Scope:** Regional
+- **Stated gap / future work:** None stated explicitly, but the study highlights the importance of identifying vulnerable areas for effective water resource management, implying further work on management strategies under changing hydrological conditions.
+- **Real-world hook:** Lake Kariba experienced historically low water levels and power shortages from reduced hydropower generation due to multiple severe droughts linked to El Niño events over the last 25 years.
+- **Direction hint:** Investigate how reservoir operation strategies can be adapted to manage ecological impacts and hydropower reliability under drought-induced water level variability in tropical reservoirs.
+
 ## Physics-constrained large language model-assisted optimal scheduling approach for hydro-wind-solar systems considering multi-level backwater effects
 - **Journal/date/type:** Applied Energy / 2026-09-12 / article
 - **DOI:** https://doi.org/10.1016/j.apenergy.2026.128819  |  **Citations/yr:** 2.0
@@ -1598,13 +1652,22 @@ Based on OpenAlex metadata and abstracts only, not full-text review.
 - **Direction hint:** Explore how integrating physics-informed AI models can improve scheduling and operational decisions in hydro-solar-wind hybrid systems, especially accounting for hydrodynamic effects like backwater.
 
 ## Renewable energy droughts under high variable renewables penetration: meteorological drivers, system impacts, and planning uses
-- **Journal/date/type:** Renewable and Sustainable Energy Reviews / 2026-09-11 / article
+- **Journal/date/type:** Renewable and Sustainable Energy Reviews / 2026-09-11 / review
 - **DOI:** https://doi.org/10.1016/j.rser.2026.117463  |  **Citations/yr:** 2.0
 - **Found via:** (hydropower OR hydroelectric) AND (drought OR "dry year" OR "power shortage") AND (solar OR wind OR photovoltaic OR grid); (hydropower OR hydroelectric) AND (flexibility OR "grid services" OR balancing OR "capacity credit"); (hydropower OR hydroelectric) AND (solar OR wind OR photovoltaic OR "variable renewable") | cites Balancing-oriented hydropower operation makes the clean energy transition more a
 - **Relevance:** Medium  |  **Scope:** Regional (with strong regional concentration of research scope noted)
 - **Stated gap / future work:** Research priorities include improving climate projections, hydropower operations modeling, forecasting methods, and characterization of extreme renewable energy droughts.
 - **Real-world hook:** Increasing penetration of variable renewable energy sources in power systems leading to exposure to meteorologically driven renewable energy droughts.
 - **Direction hint:** Investigate how hydropower operations and reservoir management can be optimized to mitigate renewable energy drought impacts under variable renewable penetration.
+
+## Time-of-Use Pricing Enhances Vehicle-to-Grid Benefits for Power Systems and Vehicle Owners but May Undermine Decarbonization
+- **Journal/date/type:** Environmental Science & Technology / 2026-09-03 / article
+- **DOI:** https://doi.org/10.1021/acs.est.6c03971  |  **Citations/yr:** 2.0
+- **Found via:** ("pumped storage" OR "pumped hydro"); (hydropower OR hydroelectric OR reservoir) AND (flexibility OR "grid services" OR balancing); (hydropower OR hydroelectric) AND ("hydraulic head" OR "turbine efficiency" OR "unit commitment" OR "turbine discharge") AND (photovoltaic OR solar OR wind); (hydropower OR hydroelectric) AND (flexibility OR "grid services" OR balancing OR "capacity credit"); (hydropower OR hydroelectric) AND (solar OR wind OR photovoltaic OR "variable renewable")
+- **Relevance:** Medium  |  **Scope:** Regional
+- **Stated gap / future work:** A shift toward dynamic, carbon-aware pricing mechanisms is essential to ensure V2G deployment supports decarbonization goals.
+- **Real-world hook:** Application to the 2030 Jing-Jin-Tang power grid and current static time-of-use tariffs.
+- **Direction hint:** Investigate how dynamic, carbon-aware electricity pricing can be designed to optimize V2G benefits while minimizing negative impacts on hydropower operation and emissions.
 
 ## Optimization of Closed-Loop Pumped-Storage Hydropower Siting
 - **Journal/date/type:** arXiv / 2026-08-25 / preprint
@@ -1624,23 +1687,23 @@ Based on OpenAlex metadata and abstracts only, not full-text review.
 - **Real-world hook:** Addresses sustainable methanol production in water-scarce regions globally, relevant for chemical industry decarbonization and water-energy nexus challenges.
 - **Direction hint:** How can flexible operation of DAC-based chemical production systems be optimized under climatic variability to support energy-water trade-offs in hydropower-dependent grids?
 
-## Multi-timescale coordination of hydro–wind–PV systems with pumped storage for enhanced operational flexibility
-- **Journal/date/type:** Energy Conversion and Management / 2026-08-15 / article
-- **DOI:** https://doi.org/10.1016/j.enconman.2026.122051  |  **Citations/yr:** 2.0
-- **Found via:**  | cites Complementary scheduling of hydro-wind-PV-storage systems: Addressing flexibilit; Economic operation of a wind-solar-hydro complementary system considering risks 
-- **Relevance:** Medium  |  **Scope:** Not established from title
-- **Stated gap / future work:** Not established from title
-- **Real-world hook:** Not established from title
-- **Direction hint:** Not established from title
-
-## Artificial intelligence-based response surface stochastic dynamic programming for long-term operation rule derivation of cascade hydropower reservoirs
-- **Journal/date/type:** Journal of Hydrology / 2026-08-10 / article
-- **DOI:** https://doi.org/10.1016/j.jhydrol.2026.136216  |  **Citations/yr:** 2.0
-- **Found via:** (reservoir OR dam) AND (operation OR reoperation) AND (electricity OR power OR energy) | cites Hydropower curtailment in Yunnan Province, southwestern China: Constraint analys
+## Evaluating pumped hydro storage system impacts through life cycle assessment
+- **Journal/date/type:** Applied Energy / 2026-08-11 / article
+- **DOI:** https://doi.org/10.1016/j.apenergy.2026.128604  |  **Citations/yr:** 2.0
+- **Found via:** (hydropower OR hydroelectric) AND (solar OR wind OR photovoltaic OR "variable renewable")
 - **Relevance:** Medium  |  **Scope:** Regional
-- **Stated gap / future work:** Not established from title
-- **Real-world hook:** Not established from title
-- **Direction hint:** Explore how AI-enhanced stochastic dynamic programming can improve flexible operation of cascade hydropower systems under uncertainty.
+- **Stated gap / future work:** Need to enhance Life Cycle Inventory data quality through primary industry sources and incorporate photovoltaic systems into future models for a more holistic evaluation.
+- **Real-world hook:** Analysis based on an existing European Alpine PHS facility and realistic energy mix scenarios including wind, grid, hydroelectric plants, and PHS.
+- **Direction hint:** How does integrating photovoltaic systems with pumped hydro storage affect reservoir operations, turbine releases, and water balance accounting under renewable integration?
+
+## Energy-industry system transition options for the Eastern Africa power pool
+- **Journal/date/type:** Renewable and Sustainable Energy Reviews / 2026-07-17 / article
+- **DOI:** https://doi.org/10.1016/j.rser.2026.117265  |  **Citations/yr:** 2.0
+- **Found via:** (hydropower OR hydroelectric) AND (solar OR wind OR photovoltaic OR "variable renewable")
+- **Relevance:** Medium  |  **Scope:** Regional
+- **Stated gap / future work:** The study addresses critical gaps in African energy transition literature but does not explicitly state limitations or future work in the abstract.
+- **Real-world hook:** Eastern Africa Power Pool's energy transition planning and policy roadmaps aiming for sustainable development, energy security, and climate goals.
+- **Direction hint:** How can integration of solar PV and wind with hydropower in Eastern Africa be optimized to manage reservoir operations, turbine releases, and spill under climate variability and operating constraints?
 
 ## The Environmental Cost of Digital Sovereignty: Water, Energy, and Emissions Impacts of Sovereign AI Infrastructure in the Global South
 - **Journal/date/type:** arXiv / 2026-07-15 / preprint
@@ -1659,6 +1722,15 @@ Based on OpenAlex metadata and abstracts only, not full-text review.
 - **Stated gap / future work:** Need for better representation of hydropower operational behavior in large-scale, aggregated energy system models to improve accuracy, especially under high renewable penetration scenarios.
 - **Real-world hook:** Application to the North European Backbone pan-European energy system model and implications for the pan-European transmission network development.
 - **Direction hint:** How can hydropower operational constraints be integrated with solar PV-induced turbine release changes to improve water-energy accounting and reservoir management under renewable integration?
+
+## Assessment of Sentinel-1 C-band SAR snow depth assimilation in operational hydrological modeling of high-alpine catchments
+- **Journal/date/type:** Journal of Hydrology / 2026-06-16 / article
+- **DOI:** https://doi.org/10.1016/j.jhydrol.2026.135888  |  **Citations/yr:** 2.0
+- **Found via:** (hydropower OR hydroelectric) AND (drought OR "dry year" OR "power shortage") AND (solar OR wind OR photovoltaic OR grid); (hydropower OR hydroelectric) AND (drought OR "power shortage" OR outage OR blackout)
+- **Relevance:** Medium  |  **Scope:** Regional with transferable mechanism (snow depth data assimilation for hydrological modeling applicable to other mountainous or ungauged basins).
+- **Stated gap / future work:** The approach shows promise for modeling remote, ungauged basins globally, implying further testing and application in diverse regions is needed.
+- **Real-world hook:** Operational hydrological modeling used for hydropower and flood forecasting in Austrian high-alpine catchments between 2016 and 2024.
+- **Direction hint:** How can satellite-derived snow depth assimilation be integrated into reservoir operation models to enhance hydropower flexibility under climate variability and drought conditions?
 
 ## Short-term net load smoothing via stochastic scheduling of runoff-contained cascade hydropower under wind-photovoltaic uncertainty
 - **Journal/date/type:** Renewable Energy / 2026-06-10 / article
@@ -1795,6 +1867,42 @@ Based on OpenAlex metadata and abstracts only, not full-text review.
 - **Real-world hook:** The study focuses on the Columbia River Basin, a heavily regulated basin with over 250 dams and significant groundwater withdrawals, relevant for water management decisions.
 - **Direction hint:** Investigate integrated modeling approaches that capture groundwater-surface water interactions and reservoir operations to enhance hydropower operation planning under variable water availability.
 
+## Mitigating downstream thermal stress and hydropeaking through reservoir operation in Alpine systems
+- **Journal/date/type:** Environmental Research Letters / 2026-12-03 / article
+- **DOI:** https://doi.org/10.1088/1748-9326/aec4f4  |  **Citations/yr:** 0.0
+- **Found via:** (hydropower OR hydroelectric) AND (flexibility OR "grid services" OR balancing OR "capacity credit")
+- **Relevance:** Medium  |  **Scope:** Regional
+- **Stated gap / future work:** The approach can be tested in other Alpine systems under climate pressure, implying a need for broader application and validation beyond the single case study.
+- **Real-world hook:** Application to the Ceresole reservoir in Gran Paradiso National Park (Italy) under climate pressure scenarios.
+- **Direction hint:** How can reservoir operating rules be adapted to explicitly incorporate thermal and hydropeaking objectives alongside hydropower and irrigation goals in hydro-solar complementary systems?
+
+## Energy system impacts of globally versus locally optimised residential heating and cooling demand response in Finland across multiple weather years — A Northern European case study
+- **Journal/date/type:** Energy / 2026-12-01 / article
+- **DOI:** https://doi.org/10.1016/j.energy.2026.143312  |  **Citations/yr:** 0.0
+- **Found via:** (hydropower OR hydroelectric) AND (solar OR wind OR photovoltaic OR "variable renewable"); (hydropower OR hydroelectric) AND (flexibility OR "grid services" OR balancing OR "capacity credit")
+- **Relevance:** Medium  |  **Scope:** Regional
+- **Stated gap / future work:** Economic viability of harnessing building thermal mass and domestic hot water tank flexibility may require policy support; detailed mechanisms behind hydropower conservation with demand response need further exploration.
+- **Real-world hook:** Application to Finland's 2025 Northern European energy system and implications for managing increasing shares of variable renewable energy in power grids.
+- **Direction hint:** How can the timing and magnitude of demand response-induced reductions in electricity demand be coordinated with reservoir operating rules and refill dynamics to optimize hydropower use and minimize spill or curtailment?
+
+## Diagnosing and Correcting Temporal-Scale Mismatch in Hydro-Wind-Solar Hybrid Systems for Reliable Renewable Energy Integration
+- **Journal/date/type:** Energy / 2026-12-01 / article
+- **DOI:** https://doi.org/10.1016/j.energy.2026.143403  |  **Citations/yr:** 0.0
+- **Found via:** (hydropower OR hydroelectric) AND (photovoltaic OR solar OR wind) AND (complementary OR complementarity OR hybrid) AND (operation OR scheduling OR dispatch); (hydropower OR hydroelectric) AND (solar OR wind OR photovoltaic OR "variable renewable"); (hydropower OR hydroelectric) AND (flexibility OR "grid services" OR balancing OR "capacity credit") | cites Balancing-oriented hydropower operation makes the clean energy transition more a; Quantifying the impact of extreme weather on China’s hydropower–wind–solar renew
+- **Relevance:** Medium  |  **Scope:** Not established from title
+- **Stated gap / future work:** Not established from title
+- **Real-world hook:** Not established from title
+- **Direction hint:** Not established from title
+
+## Optimal load distribution of heterogeneous hydropower units using piecewise-linear characteristic curves and mixed-integer linear programming
+- **Journal/date/type:** Renewable Energy / 2026-11-30 / article
+- **DOI:** https://doi.org/10.1016/j.renene.2026.126770  |  **Citations/yr:** 0.0
+- **Found via:** (hydropower OR hydroelectric) AND (flexibility OR "grid services" OR balancing OR "capacity credit")
+- **Relevance:** Medium  |  **Scope:** Regional
+- **Stated gap / future work:** Not established from title
+- **Real-world hook:** None stated
+- **Direction hint:** Investigate how optimization methods for load distribution among diverse hydropower units could be adapted to incorporate solar PV integration impacts on turbine releases and reservoir operations.
+
 ## Economic assessment of seasonal hydropower–solar complementarity at the rural-settlement scale in China
 - **Journal/date/type:** Applied Energy / 2026-11-27 / article
 - **DOI:** https://doi.org/10.1016/j.apenergy.2026.129315  |  **Citations/yr:** 0.0
@@ -1816,20 +1924,11 @@ Based on OpenAlex metadata and abstracts only, not full-text review.
 ## Scheduling of Variable-Speed Pumped Storage via Hierarchical Reinforcement Learning
 - **Journal/date/type:** arXiv / 2026-11-20 / preprint
 - **DOI:** https://doi.org/10.48550/arxiv.2611.28310  |  **Citations/yr:** 0.0
-- **Found via:** (hydropower OR hydroelectric) AND (solar OR wind OR photovoltaic OR "variable renewable"); (hydropower OR hydroelectric) AND (flexibility OR "grid services" OR balancing OR "capacity credit")
+- **Found via:** (hydropower OR hydroelectric) AND (flexibility OR "grid services" OR balancing OR "capacity credit"); (hydropower OR hydroelectric) AND (solar OR wind OR photovoltaic OR "variable renewable")
 - **Relevance:** Medium  |  **Scope:** Regional (applicable to markets with variable-speed pumped storage and similar market structures)
 - **Stated gap / future work:** None stated explicitly; however, the approach addresses challenges of nonconvex operating regions and deliverability constraints, implying further exploration of safety and feasibility in learning policies.
 - **Real-world hook:** Application to two-settlement electricity markets where variable-speed pumped storage hydropower plants participate via bidding and dispatch decisions.
 - **Direction hint:** How can reinforcement learning frameworks be adapted to incorporate reservoir operating rules and water balance constraints to optimize hydro-solar complementary operations under renewable integration?
-
-## Mitigating downstream thermal stress and hydropeaking through reservoir operation in Alpine systems
-- **Journal/date/type:** Environmental Research Letters / 2026-11-20 / article
-- **DOI:** https://doi.org/10.1088/1748-9326/aec4f4  |  **Citations/yr:** 0.0
-- **Found via:** (hydropower OR hydroelectric) AND (flexibility OR "grid services" OR balancing OR "capacity credit")
-- **Relevance:** Medium  |  **Scope:** Regional
-- **Stated gap / future work:** The approach can be tested in other Alpine systems under climate pressure, implying a need for broader application and validation beyond the single case study.
-- **Real-world hook:** Application to the Ceresole reservoir in Gran Paradiso National Park (Italy) under climate pressure scenarios.
-- **Direction hint:** How can reservoir operating rules be adapted to explicitly incorporate thermal and hydropeaking objectives alongside hydropower and irrigation goals in hydro-solar complementary systems?
 
 ## Day-Ahead Scheduling Optimization and Parameter Sensitivity Analysis of Power Delivery Curves in a Cascade Hydro–Wind–PV–Pumped-Storage Hybrid System
 - **Journal/date/type:** Energy / 2026-11-16 / article
@@ -1852,7 +1951,7 @@ Based on OpenAlex metadata and abstracts only, not full-text review.
 ## Understanding future extreme renewable energy droughts with ensemble boosting
 - **Journal/date/type:** ESS Open Archive / 2026-11-12 / preprint
 - **DOI:** https://doi.org/10.22541/essoar.15012112/v1  |  **Citations/yr:** 0.0
-- **Found via:** (hydropower OR hydroelectric) AND (solar OR wind OR photovoltaic OR "variable renewable"); (hydropower OR hydroelectric) AND (drought OR "dry year" OR "power shortage") AND (solar OR wind OR photovoltaic OR grid)
+- **Found via:** (hydropower OR hydroelectric) AND (drought OR "dry year" OR "power shortage") AND (solar OR wind OR photovoltaic OR grid); (hydropower OR hydroelectric) AND (solar OR wind OR photovoltaic OR "variable renewable")
 - **Relevance:** Medium  |  **Scope:** Regional
 - **Stated gap / future work:** The study highlights the unpredictability of net load in fully renewable systems and questions the assumption of perfect foresight, implying a need for improved forecasting and planning methods.
 - **Real-world hook:** Decarbonization and electrification of energy systems increasing vulnerability to climate change and extremes.
@@ -1885,14 +1984,14 @@ Based on OpenAlex metadata and abstracts only, not full-text review.
 - **Real-world hook:** None stated
 - **Direction hint:** Investigate how multi-objective optimization algorithms like QSFLA can be applied to balance environmental flow requirements with reservoir operations in hydro-solar complementary systems.
 
-## Global warming intensifies compound renewable energy droughts
-- **Journal/date/type:** Communications Earth & Environment / 2026-10-29 / article
-- **DOI:** https://doi.org/10.1038/s43247-026-04183-7  |  **Citations/yr:** 0.0
-- **Found via:**  | cites Quantifying the impact of extreme weather on China’s hydropower–wind–solar renew
-- **Relevance:** Medium  |  **Scope:** Global or transferable mechanism
-- **Stated gap / future work:** The study highlights the need to integrate compound risk assessments into renewable energy planning to ensure system reliability under warming scenarios, implying further work on planning and adaptation strategies.
-- **Real-world hook:** The transition to renewable energy systems to mitigate climate change and achieve climate neutrality, and the challenges posed by increasing renewable energy droughts under global warming scenarios (1.5°C, 2°C, and 3°C).
-- **Direction hint:** How can reservoir operating rules and hydro-solar complementary operations be adapted to mitigate the increased risk of renewable energy droughts driven by solar radiation variability under climate warming?
+## Hydropower-enhanced spatial modelling for green hydrogen in data-constrained countries
+- **Journal/date/type:** Renewable Energy / 2026-11-01 / article
+- **DOI:** https://doi.org/10.1016/j.renene.2026.126756  |  **Citations/yr:** 0.0
+- **Found via:** (hydropower OR hydroelectric) AND (solar OR wind OR photovoltaic OR "variable renewable")
+- **Relevance:** Medium  |  **Scope:** Regional (applicable to hydropower-rich, data-constrained countries globally)
+- **Stated gap / future work:** None stated explicitly; however, the model shows plant-level deviations in hydropower availability estimates, implying potential for refinement in hydrological data or modeling accuracy.
+- **Real-world hook:** Application to Laos as a national-scale case study demonstrating model utility in a hydropower-rich, data-constrained country; supports strategic planning and investment for low-carbon hydrogen economies.
+- **Direction hint:** How can hydropower integration in spatial planning models be extended to incorporate reservoir operating rules and water balance accounting to assess impacts on reservoir storage, turbine releases, and spill under renewable energy integration?
 
 ## A scenario-based risk control framework for medium-term dispatch of hydro-wind-solar hybrid systems under consecutive multi-day extreme events
 - **Journal/date/type:** Applied Energy / 2026-10-28 / article
@@ -2038,15 +2137,6 @@ Based on OpenAlex metadata and abstracts only, not full-text review.
 - **Real-world hook:** The study addresses challenges in monitoring and modeling hydropower plant transient states during primary frequency regulation, relevant for grid stability and hydropower operation.
 - **Direction hint:** Investigate how PINN-based state reconstruction could support improved reservoir operating rules or turbine release decisions under variable renewable integration scenarios.
 
-## Effects of Reduced Precipitation and Water Level Variability on Phytoplankton Dynamics and Thermal Structure in a Large Tropical Reservoir
-- **Journal/date/type:** Water Resources Research / 2026-09-29 / article
-- **DOI:** https://doi.org/10.1029/2026wr043749  |  **Citations/yr:** 0.0
-- **Found via:** (hydropower OR hydroelectric OR reservoir) AND (flexibility OR "grid services" OR balancing); (hydropower OR hydroelectric) AND (drought OR "power shortage" OR outage OR blackout); (hydropower OR hydroelectric) AND (flexibility OR "grid services" OR balancing OR "capacity credit")
-- **Relevance:** Medium  |  **Scope:** Regional
-- **Stated gap / future work:** None stated explicitly, but the study highlights the importance of identifying vulnerable areas for effective water resource management, implying further work on management strategies under changing hydrological conditions.
-- **Real-world hook:** Lake Kariba experienced historically low water levels and power shortages from reduced hydropower generation due to multiple severe droughts linked to El Niño events over the last 25 years.
-- **Direction hint:** Investigate how reservoir operation strategies can be adapted to manage ecological impacts and hydropower reliability under drought-induced water level variability in tropical reservoirs.
-
 ## Price makers in 100 % renewable power systems: shadow price formation through flexibility options, hydropower, and congestion in a multi-zonal model
 - **Journal/date/type:** Energy Conversion and Management / 2026-09-21 / article
 - **DOI:** https://doi.org/10.1016/j.enconman.2026.122181  |  **Citations/yr:** 0.0
@@ -2064,6 +2154,15 @@ Based on OpenAlex metadata and abstracts only, not full-text review.
 - **Stated gap / future work:** Existing assessment frameworks misattribute indirect water consumption spatially and temporally; integrated modeling is needed to better inform siting, design, and reporting practices.
 - **Real-world hook:** Rapid development of data centers in Michigan and their cooling technology choices impacting regional water resources.
 - **Direction hint:** How can integrated water-energy models be adapted to evaluate water-energy trade-offs of flexible hydropower operation under varying electricity demands from emerging loads like data centers?
+
+## Harnessing Nepal's surplus hydropower: Comparative economics of green hydrogen and other energy storage options
+- **Journal/date/type:** Energy Strategy Reviews / 2026-09-19 / article
+- **DOI:** https://doi.org/10.1016/j.esr.2026.102364  |  **Citations/yr:** 0.0
+- **Found via:** (hydropower OR hydroelectric) AND (solar OR wind OR photovoltaic OR "variable renewable"); (hydropower OR hydroelectric) AND (flexibility OR "grid services" OR balancing OR "capacity credit")
+- **Relevance:** Medium  |  **Scope:** Regional
+- **Stated gap / future work:** Hydrogen re-electrification remains primarily at the research stage pending cost reductions; long-term strategies should focus on electrification, generation diversification, and cross-border electricity trade.
+- **Real-world hook:** Nepal's projected wet-season hydropower surplus from 2026 onward and the need for economically viable energy storage solutions to manage seasonal surpluses and deficits.
+- **Direction hint:** How can pumped hydro energy storage be integrated with existing reservoir operations to optimize hydropower surplus management and what are the implications for reservoir storage, turbine releases, and spill under varying demand scenarios?
 
 ## Coordinated dispatch of hydro-wind-photovoltaic systems based on a differentiated peak-shaving method for cascaded hydropower stations
 - **Journal/date/type:** Renewable Energy / 2026-09-18 / article
@@ -2083,14 +2182,14 @@ Based on OpenAlex metadata and abstracts only, not full-text review.
 - **Real-world hook:** Application to day-ahead scheduling of Underground Pumped Hydro Energy Storage Systems, relevant for energy storage integration in power systems.
 - **Direction hint:** Investigate how MI-DPC can be adapted for reservoir operation and hydropower scheduling under deep uncertainty and integrated with variable renewable generation forecasts.
 
-## Time-of-Use Pricing Enhances Vehicle-to-Grid Benefits for Power Systems and Vehicle Owners but May Undermine Decarbonization
-- **Journal/date/type:** Environmental Science & Technology / 2026-09-03 / article
-- **DOI:** https://doi.org/10.1021/acs.est.6c03971  |  **Citations/yr:** 0.0
-- **Found via:** ("pumped storage" OR "pumped hydro"); (hydropower OR hydroelectric OR reservoir) AND (flexibility OR "grid services" OR balancing); (hydropower OR hydroelectric) AND ("hydraulic head" OR "turbine efficiency" OR "unit commitment" OR "turbine discharge") AND (photovoltaic OR solar OR wind); (hydropower OR hydroelectric) AND (flexibility OR "grid services" OR balancing OR "capacity credit"); (hydropower OR hydroelectric) AND (solar OR wind OR photovoltaic OR "variable renewable")
-- **Relevance:** Medium  |  **Scope:** Regional
-- **Stated gap / future work:** A shift toward dynamic, carbon-aware pricing mechanisms is essential to ensure V2G deployment supports decarbonization goals.
-- **Real-world hook:** Application to the 2030 Jing-Jin-Tang power grid and current static time-of-use tariffs.
-- **Direction hint:** Investigate how dynamic, carbon-aware electricity pricing can be designed to optimize V2G benefits while minimizing negative impacts on hydropower operation and emissions.
+## Co-Optimized Generation, Transmission, and Storage Expansion: System Value and Optimal Duration of Pumped-Storage Hydropower
+- **Journal/date/type:** arXiv / 2026-08-27 / preprint
+- **DOI:** https://doi.org/10.2139/ssrn.7208511  |  **Citations/yr:** 0.0
+- **Found via:** (hydropower OR hydroelectric) AND (solar OR wind OR photovoltaic OR "variable renewable")
+- **Relevance:** Medium  |  **Scope:** Not established from title
+- **Stated gap / future work:** Not established from title
+- **Real-world hook:** Not established from title
+- **Direction hint:** Investigate how pumped-storage hydropower duration and integration with generation and transmission expansion affect system value and operational flexibility.
 
 ## From Daily Fluctuations to Annual Hydrological Cycles: A Wavelet-Based Analysis of Nonstationary Seasonality in Senegal River Hydropower Inflows
 - **Journal/date/type:** arXiv / 2026-08-24 / preprint
@@ -2118,15 +2217,6 @@ Based on OpenAlex metadata and abstracts only, not full-text review.
 - **Stated gap / future work:** None stated
 - **Real-world hook:** China's chemical sector decarbonization by 2060 with regionally tailored energy transitions
 - **Direction hint:** Investigate how integrating locally available hydropower into diversified energy portfolios can enhance flexibility and reduce risks in decarbonizing industrial sectors under spatial and technological constraints.
-
-## Evaluating pumped hydro storage system impacts through life cycle assessment
-- **Journal/date/type:** Applied Energy / 2026-08-11 / article
-- **DOI:** https://doi.org/10.1016/j.apenergy.2026.128604  |  **Citations/yr:** 0.0
-- **Found via:** (hydropower OR hydroelectric) AND (solar OR wind OR photovoltaic OR "variable renewable")
-- **Relevance:** Medium  |  **Scope:** Regional
-- **Stated gap / future work:** Need to enhance Life Cycle Inventory data quality through primary industry sources and incorporate photovoltaic systems into future models for a more holistic evaluation.
-- **Real-world hook:** Analysis based on an existing European Alpine PHS facility and realistic energy mix scenarios including wind, grid, hydroelectric plants, and PHS.
-- **Direction hint:** How does integrating photovoltaic systems with pumped hydro storage affect reservoir operations, turbine releases, and water balance accounting under renewable integration?
 
 ## Socio-economic characterization and Natural Resource appraisal for watershed development around Pumped Storage Hydroelectric Project sites in Andhra Pradesh, India
 - **Journal/date/type:** EarthArXiv / 2026-08-06 / preprint
@@ -2173,15 +2263,6 @@ Based on OpenAlex metadata and abstracts only, not full-text review.
 - **Real-world hook:** Participation of electrolysis devices in day-ahead and real-time electricity markets to capitalize on volatile electricity prices.
 - **Direction hint:** How can similar decomposition and optimization methods be adapted to model flexible hydropower operation for integrating variable renewables under market and climate uncertainties?
 
-## Energy-industry system transition options for the Eastern Africa power pool
-- **Journal/date/type:** Renewable and Sustainable Energy Reviews / 2026-07-17 / article
-- **DOI:** https://doi.org/10.1016/j.rser.2026.117265  |  **Citations/yr:** 0.0
-- **Found via:** (hydropower OR hydroelectric) AND (solar OR wind OR photovoltaic OR "variable renewable")
-- **Relevance:** Medium  |  **Scope:** Regional
-- **Stated gap / future work:** The study addresses critical gaps in African energy transition literature but does not explicitly state limitations or future work in the abstract.
-- **Real-world hook:** Eastern Africa Power Pool's energy transition planning and policy roadmaps aiming for sustainable development, energy security, and climate goals.
-- **Direction hint:** How can integration of solar PV and wind with hydropower in Eastern Africa be optimized to manage reservoir operations, turbine releases, and spill under climate variability and operating constraints?
-
 ## Resilience-oriented stochastic short-term scheduling of basin-scale hydro-wind-solar systems under compound uncertainties
 - **Journal/date/type:** Applied Energy / 2026-07-13 / article
 - **DOI:** https://doi.org/10.1016/j.apenergy.2026.128432  |  **Citations/yr:** 0.0
@@ -2199,15 +2280,6 @@ Based on OpenAlex metadata and abstracts only, not full-text review.
 - **Stated gap / future work:** None stated
 - **Real-world hook:** India's electricity system planning under ambitious carbon emission reduction targets (up to 90% below current levels by 2050)
 - **Direction hint:** How can flexible hydropower operation be integrated into India's low-carbon pathways to complement solar and battery storage under uncertainty?
-
-## Operational and market impacts of residential solar photovoltaics using a system operator-derived dispatch framework
-- **Journal/date/type:** Energy / 2026-07-10 / article
-- **DOI:** https://doi.org/10.1016/j.energy.2026.141862  |  **Citations/yr:** 0.0
-- **Found via:** (hydropower OR hydroelectric) AND (solar OR wind OR photovoltaic OR "variable renewable")
-- **Relevance:** Medium  |  **Scope:** Regional
-- **Stated gap / future work:** None stated
-- **Real-world hook:** Analysis based on New Zealand's electricity market and system operator's market clearing engine
-- **Direction hint:** How do the timing and magnitude of solar PV-induced reductions in hydro turbine dispatch affect reservoir storage dynamics, spill, and operating rule constraints in hydro-solar complementary systems?
 
 ## A Multi-Scale Optimization Framework for Grid-Integrated Electrolysis
 - **Journal/date/type:** arXiv / 2026-07-10 / preprint
@@ -2253,15 +2325,6 @@ Based on OpenAlex metadata and abstracts only, not full-text review.
 - **Stated gap / future work:** Not established from title
 - **Real-world hook:** Not established from title
 - **Direction hint:** Investigate how hybrid modeling approaches combining physical and data-driven methods can enhance hydropower forecasting accuracy under changing system dynamics.
-
-## Assessment of Sentinel-1 C-band SAR snow depth assimilation in operational hydrological modeling of high-alpine catchments
-- **Journal/date/type:** Journal of Hydrology / 2026-06-16 / article
-- **DOI:** https://doi.org/10.1016/j.jhydrol.2026.135888  |  **Citations/yr:** 0.0
-- **Found via:** (hydropower OR hydroelectric) AND (drought OR "dry year" OR "power shortage") AND (solar OR wind OR photovoltaic OR grid); (hydropower OR hydroelectric) AND (drought OR "power shortage" OR outage OR blackout)
-- **Relevance:** Medium  |  **Scope:** Regional with transferable mechanism (snow depth data assimilation for hydrological modeling applicable to other mountainous or ungauged basins).
-- **Stated gap / future work:** The approach shows promise for modeling remote, ungauged basins globally, implying further testing and application in diverse regions is needed.
-- **Real-world hook:** Operational hydrological modeling used for hydropower and flood forecasting in Austrian high-alpine catchments between 2016 and 2024.
-- **Direction hint:** How can satellite-derived snow depth assimilation be integrated into reservoir operation models to enhance hydropower flexibility under climate variability and drought conditions?
 
 ## Pushing the Frontiers for Floating Solar Photovoltaics -- The Case for South America
 - **Journal/date/type:** arXiv / 2026-06-11 / preprint

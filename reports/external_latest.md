@@ -1,94 +1,40 @@
 # Weekly external information monitor
 
-Run date: 2026-11-30
-New records: 10
+Run date: 2026-12-07
+New records: 4
 
-## Global electricity generation more than doubled from 2000 to 2025 - U.S. Energy Information Administration (EIA) (.gov)
+## Floods from the Himalayas’ most dangerous lakes could kill hundreds. An hour of early warning could save almost all of them. - AGU Newsroom
 
-- Date: 2026-11-27
-- Source: EIA
-- Topics: Energy systems
-- Link: https://news.google.com/rss/articles/CBMiY0FVX3lxTE41dW8xT0pfUU9IR2w0c3lQeEc2QmY4QWRJY2ZRZDlxRmNWMTFjSnBIOTZKdnZ1UzJFa19Vd2NyX2lvRU5mdkNLXzBOTW5xMllPbzlqQm9mRzVwTHdnRlF6aEpJbw?oc=5
-
-Global electricity generation more than doubled from 2000 to 2025 &nbsp;&nbsp; U.S. Energy Information Administration (EIA) (.gov)
-
-## Almost 60% of primary energy used for electricity is lost to conversion and transmission - U.S. Energy Information Administration (EIA) (.gov)
-
-- Date: 2026-11-25
-- Source: EIA
-- Topics: Energy systems
-- Link: https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIR19HMUxBTUt1RWRHU3VLRnN4eHhveGpLenUyQy1PeTZiU2VJNHcwR1Y1LV9RTnNCTFpvYzFUTUpicFBveTBPd2l0UVlwMUdEQVBUUzkxR29ZMlpFZ1NCZ1Fibw?oc=5
-
-Almost 60% of primary energy used for electricity is lost to conversion and transmission &nbsp;&nbsp; U.S. Energy Information Administration (EIA) (.gov)
-
-## Global Drought News Tracker - NOAA (.gov)
-
-- Date: 2026-11-23
-- Source: NOAA
+- Date: 2026-12-03
+- Source: AGU
 - Topics: Climate and drought
-- Link: https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MdVlaTkk1d29HNmZkZFdqLTd5ZTk0bzM2ZTZTWlIxVDVWbnJKOUVQaVJ6SEcwTW1jNi1VWV9ITWdvR2N0OEtwWVlxUWY5bkxZTzc5d25WQ19zYi1ZMnJoUTVMbEpuQQ?oc=5
+- Link: https://news.google.com/rss/articles/CBMi7gFBVV95cUxNT1BQRUNvRVpTbGVKVktURGlCZUhRUmEyYmNScHV5dzZpYlJ2NFY2Ymh0NzEtekdKamhTbENzY3JaLW8ySFNmSi1ld24tbm5rajlUVk1QTGFlMmdzUnpnb3FXdjNTeDVTSXEwX29Lak5SYzZ4ZFZZbXk2QjRfWUZwZnRHSkpVamVRdHJKRlQ2dHJGd1JuTy1fNFhvajJzNVhYN3MzUnQ4YTVsX0FWZUROV2c1V2dRYmVPbm1yQmVSQWxkMDViLTQ2V2RDeGVYakRNU1RSNWhpeFdXTU93eGk0Mkp6SF8zdFQ0eHN5elhR?oc=5
 
-Global Drought News Tracker &nbsp;&nbsp; NOAA (.gov)
+Floods from the Himalayas’ most dangerous lakes could kill hundreds. An hour of early warning could save almost all of them. &nbsp;&nbsp; AGU Newsroom
 
-## Portugal Roundtable - July 2026 Revenue stabilisation mechanisms for long-duration electricity storage - International Hydropower Association (IHA)
+## Natel Energy Advances Modular Hydropower Technology that Supports Watershed Restoration - Department of Energy (.gov)
 
 - Date: 2026-11-18
-- Source: IHA
+- Source: DOE
+- Topics: Hydropower
+- Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxNZzJURjk4V196ZjNFZ1REZEw5cVIxZHhCVmMyMDhHRThJODVWNWtzakc4WS1CYmJuYlFGeVk0QW94WWEyQkU2SWo5OElTeUxLMnJnU1JTWk16OWJyWFV0aE8xRXJ2am45V2dQQ2t6MjBwU3ZGa1BSbUl4bXEyU3piZHdrRk5TaXVlYzNhVUhsT2d2NWVZaGtrR1RTZWZ4RG9zUm5xaDNBcDE4bEI4VlVDdG9fQQ?oc=5
+
+Natel Energy Advances Modular Hydropower Technology that Supports Watershed Restoration &nbsp;&nbsp; Department of Energy (.gov)
+
+## Solutions for building a new power system: The Role of grids, storage and hydropower_Summary - IRENA – International Renewable Energy Agency
+
+- Date: 2026-11-14
+- Source: IRENA
 - Topics: Hydropower; Energy systems
-- Link: https://news.google.com/rss/articles/CBMie0FVX3lxTE1EUnhwZVUzR1lHTkYtYkFXejNBcjZkUG5BR1YtU2dVMWtreDNPUkVvRWt6N21OMFhLelJVR0RmeXhVV2daN0FIZ1FvR29aallJRm84Yk1SeDVjQzFqNWJJYlZTZGZqajZYSVV5Z25mTnRjZzViRkZKNm5qRQ?oc=5
+- Link: https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTER5SU1CTzhrLWlQZFAxdndncjZVLTV5NDNpZk5ZYkdxVnk3cHBXOElhOF9JTmNFRjltNER6TFBtUm1xTjcwNXVzOVZxTjFObkJuZEtoemRHWnFMemRsRDdDZTh0eWRHT19XY19GZlBaMW9UcUFUVTdFMEw4eVZfblN1c2tMT2dOOWRGdU9yTVNKRHVES3ctRFJVZHl1cXJDdkhubk13SXJRMVIydXdKQ3NuYmFEMnpMS2ltcjVybVU4VjRmX2FpQ0JKb3AzUi10dkRURg?oc=5
 
-Portugal Roundtable - July 2026 Revenue stabilisation mechanisms for long-duration electricity storage &nbsp;&nbsp; International Hydropower Association (IHA)
+Solutions for building a new power system: The Role of grids, storage and hydropower_Summary &nbsp;&nbsp; IRENA – International Renewable Energy Agency
 
-## Fish Passage at Hydroelectric Facilities - NOAA Fisheries (.gov)
+## WPTO Selects Industry Partners for Technical Assistance Projects To Further Understand Hydropower’s Value to the Evolving Power Grid - Department of Energy (.gov)
 
-- Date: 2026-11-18
-- Source: NOAA
-- Topics: Hydropower
-- Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxPNW5KRDVTVk9SUTZFcGFoR19tSkpFMWpQMU5jdVlvQmVJS015NUVETnZnV25obHJzcUlYV3F4c2VQbHBWaUtXcGp1b3B1bXAwTmJFbHU4VFlXdVdKeVB5WkZsWFNtdFNUakhucS1Senl1Q3dkQzRveXUwZEc1NFF0cjhlaUlYOTFXdjFOM0RFNDJhZF9ndnVVLTg1NVJ1MVU?oc=5
+- Date: 2026-11-13
+- Source: DOE
+- Topics: Hydropower; Energy systems
+- Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxNaDRuTXdwbS1VVVd0YmQ5cUJCX2NlTzQxRDNTRGhrU2xyLWdqUnozQUYyaXY2S3JqQ0lXeF9CSjRuLXR5T09mcE9jSFhSMFhLdmdqbDcydWdiZlgzS1p6cTk3TGhESVNPQVhQdUxfVU4wbFBrQ3lrOEI3ZkpRZXNMY19CaFRzaHg2RXN3ZHBBMnVIQzRKSHFad0Q0Zkd6ZlpIX3RvZ2pMVERtdEh5ckkyR2pQcllrYzc0Q3A4X0Jnbw?oc=5
 
-Fish Passage at Hydroelectric Facilities &nbsp;&nbsp; NOAA Fisheries (.gov)
-
-## Open letter to UK Secretary of State: The UK cannot afford to miss its next opportunity to build pumped storage - International Hydropower Association (IHA)
-
-- Date: 2026-11-10
-- Source: IHA
-- Topics: Hydropower
-- Link: https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUDBtd2VnNnN2eTdyNDJvYTVOc0VIWTZwOVRkUGhnSlFaV3R2OWc0NHljQkh2dUFPQzd2Vk9raHZkSk1lMk1rd0hrYUNVUHl0R0VaaXU5bGc1NzRxQ3FZc3ZabzcxRnZueVA4bEdtQ2dpQzJuYUczVlI0cElzM2lFbHBnSGZKUEtONHh4TzFMVThWb1YxelIwR0xxSU15VTh3T0VYSkFmS3JSVGxBOFY3MkY3SGYzQXpxcnNzMmR1aTgtOFZLMEEwNVVRU0QzUFJqaVgxNnVRWGJJZw?oc=5
-
-Open letter to UK Secretary of State: The UK cannot afford to miss its next opportunity to build pumped storage &nbsp;&nbsp; International Hydropower Association (IHA)
-
-## Renewable electricity - Renewables 2026 - IEA - International Energy Agency
-
-- Date: 2026-11-06
-- Source: IEA
-- Topics: Energy systems
-- Link: https://news.google.com/rss/articles/CBMic0FVX3lxTFB6UkJubHI2RkRUczFLSVVMVlI4b3ZIUVg0YkxBX2pxOTVFVGdURHdSN1hKNzJfSXBQMUc5UDliTldlM2ZGM3BkaEMxSHdQWk5LLWdaQ1lqQWtjY19GZV91M2FqZE9IY2V1SGRKSDJXR0dudGs?oc=5
-
-Renewable electricity - Renewables 2026 &nbsp;&nbsp; IEA - International Energy Agency
-
-## COP31: Keynote speech - From megawatts to mega-flexibility: Rethinking power for a renewable world - International Hydropower Association (IHA)
-
-- Date: 2026-11-05
-- Source: IHA
-- Topics: Hydropower
-- Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxObjZMUHlFSm85czdhd2JpNkk3TThfMlJOS1pBTENHbW5tY1JCZU9PZElpODFiQXcyeTl0UkNsNEZ6cC1kVW13ZGJfMWtLMTV4UUhTalBXVHN4NGZENDJzQ2dSWDhZOVVfR2Q5eXlSZktxNGhDZ0hjQnM1M2x6a0E0RWtqYzJMRGdWWXp5TEJ4UW1hNXRRR2NzY01JclVFTTBjOUJ2akV4NjF1Uko3b3U1eUdLUV93QlVzREtWU0dzMEF1MkFraXRJUmRR?oc=5
-
-COP31: Keynote speech - From megawatts to mega-flexibility: Rethinking power for a renewable world &nbsp;&nbsp; International Hydropower Association (IHA)
-
-## HydroTalks: Dr. Hossein Hashemi on Groundwater Monitoring and Water Management in Arid Regions - EGU Blogs
-
-- Date: 2026-11-05
-- Source: EGU
-- Topics: Water resources
-- Link: https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQTBkX3Rnb1hleThXZlNRNTRVN09Ka1d1Q2JuQzBqdGJrTmdPSTdJWi1adk1TdkNycjExUmlkS2lIN1dsYU9TZmdTRnRFUk9Vc0xHV0dsbEdKVVRTS1FMQWVfNHo5NXU2d01MSkRTLU0zdzVHQUFOcFBjd2ZsYURiTTV4WE1PMWpHWEtvQkdfaDVZRlV5Mlc3YTJIRDM5WkdBSFJRdnc4V3hVRVNRdzBNc0NCVjVENEh5amlvZnJZejNoVEJfREdwa1JyOXlsNGpBb3RyQQ?oc=5
-
-HydroTalks: Dr. Hossein Hashemi on Groundwater Monitoring and Water Management in Arid Regions &nbsp;&nbsp; EGU Blogs
-
-## Monthly Electricity Statistics Questionnaire - IEA - International Energy Agency
-
-- Date: 2026-11-03
-- Source: IEA
-- Topics: Energy systems
-- Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxNOTJiVThTcWdUbURmZkE5dlRKRjk3YjBCN1RZOWt3OXFzVzBRUzViN2RYN2t6ZV9DUm9ucUVGQXA1Y2xqNUJkVTlKenFtR2FJcWJQbTlMLW1fdHQyVFpIdkF5TXR0cUdtX2dqX3V1UEkyUDE0VG5zeXVEMHVVblBRNWpRUENyaFg1QVlJYV8wUDIwUDIzMG5tNDhBdEgzTkxJTkRUOTFRTzk4REV1dnVueVVB?oc=5
-
-Monthly Electricity Statistics Questionnaire &nbsp;&nbsp; IEA - International Energy Agency
+WPTO Selects Industry Partners for Technical Assistance Projects To Further Understand Hydropower’s Value to the Evolving Power Grid &nbsp;&nbsp; Department of Energy (.gov)
